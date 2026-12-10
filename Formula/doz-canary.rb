@@ -9,9 +9,9 @@
 class DozCanary < Formula
   desc "Fast, suspendable Linux sandboxes (micro-VMs) for your Mac"
   homepage "https://github.com/dozable/dozable"
-  url "https://github.com/dozable/dozable/releases/download/v0.60.55/doz-0.60.55-macos-arm64.tar.gz"
-  version "0.60.55"
-  sha256 "d0d53bcd1fb994bb9cfd866b1486e43e784d334fed9e59e58b80f93bccc30d6b"
+  url "https://github.com/dozable/dozable/releases/download/v0.60.56/doz-0.60.56-macos-arm64.tar.gz"
+  version "0.60.56"
+  sha256 "568ce090cef38d9a10b8231d53c085d0ef75b3d572f68261b3fddc3f1606f5b8"
   license "MIT"
 
   conflicts_with "doz", because: "it installs the same doz command (another release channel)"
