@@ -9,9 +9,9 @@
 class DozBeta < Formula
   desc "Fast, suspendable Linux sandboxes (micro-VMs) for your Mac"
   homepage "https://github.com/dozable/dozable"
-  url "https://github.com/dozable/dozable/releases/download/v0.60.91/doz-0.60.91-macos-arm64.tar.gz"
-  version "0.60.91"
-  sha256 "41565705511f2e0ea5d23a4ac2c5b287c74f4925cb46171929290fb64e9722f7"
+  url "https://github.com/dozable/dozable/releases/download/v0.60.92/doz-0.60.92-macos-arm64.tar.gz"
+  version "0.60.92"
+  sha256 "7b2b6a5d08414953fd428728bead414e01f385d5402813c3b2106211cd4ee8d6"
   license "MIT"
 
   conflicts_with "doz", because: "it installs the same doz command (another release channel)"
